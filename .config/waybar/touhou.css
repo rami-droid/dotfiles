@@ -1,0 +1,79 @@
+
+/* =======================================================================================
+   WAYBAR STYLE — 2000s COMPUTER ANIME NEET AESTHETIC
+   Font: JetBrains Mono
+   Theme: Black base, blood-red highlights, crimson accents
+   Glow: CRT phosphor bleed on focused/active elements only
+   ======================================================================================= */
+
+* {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 13px;
+    border: none;
+    margin: 0;
+    padding: 0;
+    color: #ff2e2e;
+}
+
+/* Main bar background — translucent black with faint CRT red glow */
+window#waybar {
+    background: rgba(0, 0, 0, 0.6);
+    border-bottom: 1px solid rgba(255, 46, 46, 0.3);
+    box-shadow: 0 0 6px rgba(255, 46, 46, 0.25);
+}
+
+/* Workspaces — minimal dmenu-like look, red focus glow */
+#workspaces button {
+    background: transparent;
+    color: #bb2a2a;
+    margin: 0 3px;
+    padding: 3px 6px;
+    border-radius: 2px;
+    transition: 0.15s;
+}
+
+#workspaces button.active {
+    background: rgba(255, 46, 46, 0.15);
+    color: #ff2e2e;
+    box-shadow: 0 0 6px rgba(255, 46, 46, 0.5);
+}
+
+#workspaces button:hover {
+    background: rgba(255, 46, 46, 0.1);
+}
+
+/* Clock — centered, glowing slightly stronger */
+#clock {
+    color: #ff2e2e;
+    padding: 0 10px;
+    font-weight: 600;
+    text-shadow: 0 0 6px rgba(255, 46, 46, 0.5);
+}
+
+/* Volume (pulseaudio) — crimson highlight, glow on hover */
+#pulseaudio {
+    color: #cc2a2a;
+    padding: 0 10px;
+    text-shadow: 0 0 3px rgba(204, 42, 42, 0.6);
+}
+
+#pulseaudio:hover {
+    color: #ff2e2e;
+    text-shadow: 0 0 6px rgba(255, 46, 46, 0.8);
+}
+
+/* Tray — subtle icons, red glow on hover */
+#tray {
+    padding: 0 10px;
+}
+
+#tray > .passive {
+    opacity: 0.6;
+}
+
+#tray > .active,
+#tray > .needs-attention {
+    opacity: 1.0;
+    color: #ff2e2e;
+    text-shadow: 0 0 4px rgba(255, 46, 46, 0.6)
+}

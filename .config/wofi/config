@@ -1,0 +1,18 @@
+# General
+show=drun
+width=600
+lines=15
+prompt=
+hide_scroll=true
+allow_images=false
+insensitive=true
+
+# Appearance
+font=monospace 12
+key_expand=Tab
+matching=fuzzy
+sort_order=default
+
+# Window and border
+border=true
+border_width=5

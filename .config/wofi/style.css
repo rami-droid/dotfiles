@@ -1,0 +1,43 @@
+
+window {
+    border: 5px solid #3c3836; /* Gruvbox dark gray border */
+    background-color: #282828; /* Main background */
+    color: #ebdbb2; /* Default text color */
+}
+
+#input {
+    margin: 5px;
+    border: none;
+    background-color: #1d2021; /* Slightly darker input box */
+    color: #ebdbb2;
+    padding: 6px 8px;
+}
+
+#inner-box {
+    background-color: #282828;
+}
+
+#outer-box {
+    margin: 5px;
+    padding: 5px;
+    background-color: #282828;
+}
+
+#scroll {
+    background-color: #282828;
+}
+
+#text {
+    color: #ebdbb2;
+}
+
+#entry:selected {
+    background-color: #d79921; /* Gruvbox warm orange highlight */
+    color: #282828; /* Dark text on orange */
+    border-radius: 4px;
+}
+
+#entry {
+    padding: 4px 6px;
+}
+

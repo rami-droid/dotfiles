@@ -1,0 +1,19 @@
+{
+  "layer": "top",
+  "modules-left": [
+    "clock"
+  ],
+  "modules-center": [
+    "hyprland/workspaces"
+  ],
+  "modules-right": [
+    "pulseaudio",
+    "tray"
+  ],
+  "clock": {
+    "format": "{:%H:%M  %d.%m}"
+  },
+  "pulseaudio": {
+    "format": "{volume}%"
+  }
+}

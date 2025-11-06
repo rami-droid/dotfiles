@@ -1,0 +1,122 @@
+# =======================================================================================
+# DUNST CONFIG — 2000s COMPUTER ANIME NEET AESTHETIC (Updated Syntax)
+# Compatible with new variable rules
+# Font: JetBrains Mono
+# Theme: Black base, blood-red accents, subtle crimson highlight
+# Glow: CRT-style phosphor bleed on active notifications
+# =======================================================================================
+
+[global]
+    ### Display behavior ###
+    default_pause_level = 0
+    monitor = 0
+    follow = mouse              # Follow mouse focus (Wayland-safe)
+    enable_posix_regex = true
+
+    ### Layout ###
+    width = 300                 # Constant width
+    height = (0, 300)           # Dynamic height, max 300px
+    origin = top-right
+    offset = (15, 35)           # 15px from right, 35px from top
+    notification_limit = 3      # Up to 3 visible notifications
+
+    ### Appearance ###
+    transparency = 100           
+    padding = 8
+    horizontal_padding = 8
+    text_icon_padding = 4
+    frame_width = 2
+    gap_size = 0
+    separator_height = 1
+    separator_color = frame
+    corner_radius = 0           # CRT square corners
+    corners = none
+    line_height = 0
+    vertical_alignment = center
+
+    ### Colors ###
+    background = "#000000cc"
+    foreground = "#ff2e2e"
+    frame_color = "#ff2e2e"
+    separator_color = frame
+    highlight = "#cc2a2a"
+
+    ### Shadows and glow ###
+    # shadow = yes
+    # shadow_color = "#ff2e2e"
+    # shadow_opacity = 0.4
+    # shadow_offset = 3
+
+    ### Sorting and behavior ###
+    sort = urgency_descending
+    layer = overlay
+    force_xwayland = false
+
+    ### Fonts and formatting ###
+    font = JetBrains Mono 11
+    format = "<b>%s</b>\n%b"
+    markup = yes
+    show_age_threshold = 60
+    ignore_newline = false
+    stack_duplicates = true
+    hide_duplicate_count = false
+    show_indicators = true
+
+    ### Progress bar ###
+    progress_bar = true
+    progress_bar_horizontal_alignment = center
+    progress_bar_height = 8
+    progress_bar_min_width = 150
+    progress_bar_max_width = 300
+    progress_bar_frame_width = 1
+    progress_bar_corner_radius = 0
+    progress_bar_corners = all
+
+    ### Icons ###
+    icon_corner_radius = 0
+    icon_corners = all
+    enable_recursive_icon_lookup = true
+    icon_theme = "Adwaita,breeze"
+    icon_path = "/usr/share/icons"
+
+    ### History ###
+    sticky_history = false
+	idle_threshold = 0
+    history_length = 20
+
+    ### Interaction ###
+    mouse_left_click = close_current
+    mouse_middle_click = do_action,remove_current
+    mouse_right_click = close_all
+    ignore_dbusclose = false
+
+    ### Pause levels ###
+    override_pause_level = 0
+
+    ### Misc ###
+    dmenu = "/usr/bin/wofi --show drun"
+    browser = "/usr/bin/xdg-open"
+    always_run_script = true
+    class = "Dunst"
+    title = "Dunst"
+
+[urgency_low]
+    background = "#000000aa"
+    foreground = "#bb2a2a"
+    frame_color = "#3b0000"
+    timeout = 3
+
+[urgency_normal]
+    background = "#000000cc"
+    foreground = "#ff2e2e"
+    frame_color = "#cc2a2a"
+    timeout = 4
+
+[urgency_critical]
+    background = "#000000dd"
+    foreground = "#ff5c5c"
+    frame_color = "#ff2e2e"
+    timeout = 8
+    # Stronger CRT glow for critical notifications
+    # shadow_opacity = 0.8
+    # shadow_offset = 5
